@@ -1,0 +1,26 @@
+; Ординалы совпадают с оригинальной PieHid64.dll из TSW7:
+; игра импортирует функции по номерам, а не по именам.
+LIBRARY PieHid64.dll
+EXPORTS
+    ClearBuffer                 @8
+    CloseInterface              @9
+    EnumeratePIE                @10
+    ReadData                    @11
+    ReadLast                    @12
+    WriteData                   @14
+    GetReadLength               @17
+    GetWriteLength              @18
+    CleanupInterface            @20
+    FastWrite                   @22
+    SetDataCallback             @24
+    SetErrorCallback            @26
+    GetXKeyVersion              @28
+    SendLEDSausage              @34
+    SetupInterfaceEx            @42
+    BlockingReadData            @44
+    DongleCheck2                @46
+    GetErrorString              @47
+    SuppressDuplicateReports    @48
+    DisableDataCallback         @49
+    IsDataCallbackDisabled      @50
+    GetSuppressDuplicateReports @51
