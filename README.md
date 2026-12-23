@@ -23,7 +23,8 @@
 
 ## Быстрый старт
 
-1. Соберите проект (см. [Сборка](#сборка)), файлы появятся в `build/`.
+1. Скачайте архив со страницы [Releases](https://github.com/kshmatov/tsw-controller/releases)
+   или соберите проект сами (см. [Сборка](#сборка)), файлы появятся в `build/`.
 2. Откройте папку игры:
    `<Steam>\steamapps\common\Train Sim World 7\WindowsNoEditor\TS2Prototype\Binaries\ThirdParty\PieHid\Binaries`
 3. Переименуйте оригинальный `PieHid64.dll` (71 КБ) в `PieHid64.dll.orig`.
@@ -116,6 +117,9 @@ make          # build/PieHid64.dll, jstest.exe, rdtest.exe, PieHid64.ini
 make test     # юнит-тесты разбора настроек и построения отчёта (нативный gcc)
 ```
 
+Релиз: `git tag v1.0 && git push origin v1.0`. GitHub Actions
+(`.github/workflows/release.yml`) прогонит тесты, соберёт архив и опубликует его в Releases.
+
 ## Как это устроено
 
 - `TrainSimWorld.exe` загружает `PIEHID64.DLL` через delay-load и импортирует 11 функций
@@ -180,7 +184,8 @@ fully tested yet.
 
 ## Quick start
 
-1. Build the project (see [Building](#building)); the files will appear in `build/`.
+1. Download the archive from [Releases](https://github.com/kshmatov/tsw-controller/releases)
+   or build the project yourself (see [Building](#building)); the files will appear in `build/`.
 2. Open the game folder:
    `<Steam>\steamapps\common\Train Sim World 7\WindowsNoEditor\TS2Prototype\Binaries\ThirdParty\PieHid\Binaries`
 3. Rename the original `PieHid64.dll` (71 KB) to `PieHid64.dll.orig`.
@@ -272,6 +277,9 @@ sudo apt install gcc-mingw-w64-x86-64 make
 make          # build/PieHid64.dll, jstest.exe, rdtest.exe, PieHid64.ini
 make test     # unit tests for config parsing and report building (native gcc)
 ```
+
+Release: `git tag v1.0 && git push origin v1.0`. GitHub Actions
+(`.github/workflows/release.yml`) runs the tests, builds the archive and publishes it to Releases.
 
 ## How it works
 
